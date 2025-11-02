@@ -123,7 +123,7 @@ Measures used in visualization are:
 - Balance = `[Budget]-[Actual]`
 
 
-As shown from Data Visualization, It can be deduced that for the year ending December 2021:
+As shown from [Data Visualization](#Data-Visualization), It can be deduced that for the year ending December 2021:
 
 - The client budgeted a total amount of `$230,502`
 - The client spent a total amount of `$193,228`
@@ -133,7 +133,7 @@ As shown from Data Visualization, It can be deduced that for the year ending Dec
 
 # Insights
 
-As shown by Data Visualization, It can be deduced that:
+As shown by [Data Visualization](#Data-Visualization), It can be deduced that:
 
 - The client spent the most in the month of `January`
 - The client spent the least in the month of `November`
